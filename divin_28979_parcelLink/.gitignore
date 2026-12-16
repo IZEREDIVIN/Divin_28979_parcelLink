@@ -1,0 +1,6 @@
+*.log
+*.dmp
+*.dbf
+.env
+wallet/
+**/credentials*
